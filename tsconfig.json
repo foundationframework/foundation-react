@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": { "@ottili/foundation-ui": ["../../foundation-ui/dist"], "@ottili/foundation-ui/*": ["../../foundation-ui/dist/*"] }
+  },
+  "include": ["src/**/*.ts"]
+}
