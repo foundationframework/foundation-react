@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-react",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation v2 — foundation-react (D0 package skeleton)",
   "license": "Apache-2.0",
   "type": "module",
@@ -63,14 +63,14 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1",
-    "@ottili/foundation-client": "3.0.0-alpha.1",
-    "@ottili/foundation-auth": "3.0.0-alpha.1",
-    "@ottili/foundation-design": "3.0.0-alpha.1",
-    "@ottili/contracts-core": "3.0.0-alpha.1",
-    "@ottili/foundation-ui": "3.0.0-alpha.1",
-    "@ottili/sdk-runtime": "3.0.0-alpha.1"
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2",
+    "@ottili/foundation-client": "3.0.0-alpha.2",
+    "@ottili/foundation-auth": "3.0.0-alpha.2",
+    "@ottili/foundation-design": "3.0.0-alpha.2",
+    "@ottili/contracts-core": "3.0.0-alpha.2",
+    "@ottili/foundation-ui": "3.0.0-alpha.2",
+    "@ottili/sdk-runtime": "3.0.0-alpha.2"
   },
   "peerDependencies": {
     "react": "^18.3.0 || ^19.0.0",
